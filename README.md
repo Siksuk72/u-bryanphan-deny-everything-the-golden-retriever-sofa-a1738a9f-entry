@@ -1,5 +1,7 @@
 # It Was Like That
 
+[![make.fun](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f) [![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/Siksuk72/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f) [![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/Siksuk72/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
+
 Entry for "Deny Everything: The Golden Retriever Sofa Cushion Contest".
 
 A golden retriever sits bolt upright in the middle of the sofa, exactly
